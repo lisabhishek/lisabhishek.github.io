@@ -16,9 +16,11 @@ permalink: /
 <a href="{{ '/research' | relative_url }}" class="chip">Media Studies</a>
 </div>
 
-Currently working as a Library Trainee at the Vikram Sarabhai Library, Indian Institute of Management Ahmedabad. I hold a Master's degree in Library and Information Science from the University of Delhi with UGC-NET.
-My research interests lie at the intersection of digital scholarship, text mining, human-computer interaction (HCI), web content analysis, and discourse analysis.
-I have presented research at national and international conferences and published multiple peer-reviewed scholarly articles on media representation, digital discourse, and access to scholarly resources.
+Currently working as a Library Trainee at the Vikram Sarabhai Library, Indian Institute of Management Ahmedabad. I hold a Master's degree in Library and Information Science from the University of Delhi. My academic and professional background spans library and information science, digital resource management, and scholarly communication.
+
+My research interests lie at the intersection of digital scholarship, computational social science, human-computer interaction (HCI), text mining, and discourse analysis. I am interested in examining how information, narratives, and representations are produced, structured, circulated, and interpreted across digital platforms. My work particularly engages with media representation, digital discourse, web content analysis, and the relationship between technology, culture, and society.
+
+Methodologically, I am interested in combining computational approaches, including text mining and content analysis, with qualitative and interpretive methods to investigate patterns of representation and meaning-making in digital environments. I am also interested in exploring user interactions with information systems, digital knowledge infrastructures, and the ways emerging technologies reshape information access and scholarly communication. My research has resulted in multiple peer-reviewed publications and presentations at national and international academic conferences.
 
 <div class="callout callout-success" markdown="0">
 <div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Latest Publication</div>
@@ -26,8 +28,8 @@ I have presented research at national and international conferences and publishe
 </div>
 
 
-## About me
+## Dissertation
 
-I hold experience in library automation, digital resource management, cataloguing, metadata handling, and institutional repositories.
-I am particularly interested in exploring patterns of representation, narratives, and meaning-making across digital platforms through computational and qualitative research approaches.
-My broader interests include media studies, scholarly communication, and the evolving relationship between technology, information, and society. 
+Content Analysis of Library Websites of Select Indian Institutes of Technology (IITs)
+
+

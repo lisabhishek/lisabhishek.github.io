@@ -18,9 +18,9 @@ permalink: /
 
 Currently working as a Library Trainee at the Vikram Sarabhai Library, Indian Institute of Management Ahmedabad. I hold a Master's degree in Library and Information Science from the University of Delhi. My academic and professional background spans library and information science, digital resource management, and scholarly communication.
 
-My research interests lie at the intersection of digital scholarship, computational social science, human-computer interaction (HCI), text mining, and discourse analysis. I am interested in examining how information, narratives, and representations are produced, structured, circulated, and interpreted across digital platforms. My work particularly engages with media representation, digital discourse, web content analysis, and the relationship between technology, culture, and society.
+My research interests lie at the intersection of Information Science and Digital Scholarship, particularly in understanding how people interact with digital platforms and information systems and how emerging technologies shape the production, access, and use of knowledge. I am interested in studying online information behaviour, web accessibility, digital discourse, and the role of libraries in evolving information environments. 
 
-Methodologically, I am interested in combining computational approaches, including text mining and content analysis, with qualitative and interpretive methods to investigate patterns of representation and meaning-making in digital environments. I am also interested in exploring user interactions with information systems, digital knowledge infrastructures, and the ways emerging technologies reshape information access and scholarly communication. My research has resulted in multiple peer-reviewed publications and presentations at national and international academic conferences.
+My methodological interests include text mining, sentiment analysis, discourse analysis, and mixed-methods approaches combining computational and qualitative techniques. My research has explored sentiment analysis, web content analysis, web accessibility evaluation, and research support services. I have published multiple peer-reviewed journal articles, including in Q1-ranked journals, and presented my research at national and international academic conferences.
 
 <div class="callout callout-success" markdown="0">
 <div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Latest Publication</div>
@@ -28,7 +28,7 @@ Methodologically, I am interested in combining computational approaches, includi
 </div>
 
 
-## Dissertation
+## Dissertation Topic
 
 Content Analysis of Library Websites of Select Indian Institutes of Technology (IITs)
 

@@ -4,8 +4,8 @@
 
 # EXAMPLE -- replace or delete
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
-    - "(1939) B.S. Physics, Massachusetts Institute of Technology"
+    - "(2026) MLISc, University of Delhi"
+    - "(2025) BLISc, Makhanlal Chaturvedi National University of Journalism and Communication"
   educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
-    - "(1939) B.S. Physics, MIT"
+    - "(2026) MLISc, University of Delhi"
+    - "(2025) BLISc, Makhanlal Chaturvedi National University"

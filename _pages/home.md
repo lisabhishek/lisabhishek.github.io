@@ -8,37 +8,21 @@ permalink: /
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Path Integrals</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Superfluidity</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Parton Model</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Computing</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Nanotechnology</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Discourse analysis</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Sentiment Analysis</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Text Mining</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Web Librarianship</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Digital Scholarship</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Media Studies</a>
 </div>
 
-Theoretical physics is a branch of physics that focuses on the development of mathematical models and theories to understand and explain natural phenomena.
-It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
-Research in theoretical physics helps us to make predictions about how the universe works and to test these predictions through experiments.
+I am currently working as a Library Trainee at the Vikram Sarabhai Library, Indian Institute of Management Ahmedabad. I hold a Master's degree in Library and Information Science from the University of Delhi, with experience in library automation, digital resource management, cataloguing, metadata handling, and institutional repositories. My research interests lie at the intersection of digital scholarship, text mining, human-computer interaction (HCI), web content analysis, and discourse analysis. I am particularly interested in exploring patterns of representation, narratives, and meaning-making across digital platforms through computational and qualitative research approaches. My broader interests include media studies, scholarly communication, and the evolving relationship between technology, information, and society. I have presented research at national and international conferences and published peer-reviewed scholarly articles on media representation, digital discourse, and access to scholarly resources.
 
 <div class="callout callout-success" markdown="0">
-<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
-<p>Awarded the Nobel Prize jointly with Julian Schwinger and Shin'ichiro Tomonaga for fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles.</p>
+<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Latest Publication</div>
+<p>Prakash, V., & Kaushik, A. (2026). Language, Narrative, and Bias: ‘Deliveries’ and ‘Variations’ in Indian Cricket broadcast. Communication & Sport. https://doi.org/10.1177/21674795261504033 (Q1 Publication)</p>
 </div>
 
-<div class="banner-frame" markdown="0">
-<img src="{{ '/images/banner.webp' | relative_url }}" alt="Feynman diagrams" width="1400" height="449" loading="lazy">
-<div class="banner-caption">Examples of Feynman diagrams. Feynman R., <em>The theory of positrons. Phys. Rev.</em> (1949)</div>
-</div>
-
-{% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
-{% if selected contains "pub-entry" %}
-## Selected publications
-
-<div class="section-card selected-pubs" markdown="0">
-{{ selected }}
-<p style="margin: var(--space-4) 0 0;"><a href="{{ '/publications' | relative_url }}">All publications &rarr;</a></p>
-</div>
-{% endif %}
 
 ## About me
 

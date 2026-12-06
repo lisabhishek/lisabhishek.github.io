@@ -48,13 +48,17 @@ analytics:
 # navbar text without changing the URL.
 nav_pages:
   - name: about
-  - name: publications
-  - name: talks
+    label: About Me
   - name: research
-  - name: software
-  - name: team
-  - name: teaching
-  - name: blog
+    label: Research Areas
+  - name: publications
+    label: Publications
+  - name: talks
+    label: Conferences
+  - name: experience
+    label: Experience
+  - name: contact
+    label: Contact
 
 # ============================================================
 # STEP 5: Publications (assets/ref.bib)

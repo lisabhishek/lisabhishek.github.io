@@ -47,8 +47,6 @@ analytics:
 # Each name is a page in _pages/. Add `label: Papers` to change the
 # navbar text without changing the URL.
 nav_pages:
-  - name: about
-    label: About Me
   - name: research
     label: Research Areas
   - name: publications
@@ -66,8 +64,8 @@ nav_pages:
 # Your name is bolded in the publication list. Write it exactly as it
 # appears in the rendered list ("Last, F. M."); list the longest form first.
 scholar:
-  last_name: Feynman
-  first_name: ["R. P.", "R."]
+  last_name: Kaushik
+  first_name: ["Abhishek"]
   style: citesty
   locale: en
   source: /assets/

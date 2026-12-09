@@ -24,7 +24,11 @@ My methodological interests include text mining, sentiment analysis, discourse a
 
 <div class="callout callout-success" markdown="0">
 <div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Latest Publication</div>
-<p>Prakash, V., & Kaushik, A. (2026). Language, Narrative, and Bias: ‘Deliveries’ and ‘Variations’ in Indian Cricket broadcast. Communication & Sport. [https://doi.org/10.1177/21674795261504033](https://doi.org/10.1177/21674795261504033) (Q1 Publication)</p>
+<p>
+Prakash, V., &amp; Kaushik, A. (2026). Language, Narrative, and Bias: ‘Deliveries’ and ‘Variations’ in Indian Cricket broadcast. Communication &amp; Sport.
+<a href="https://doi.org/10.1177/21674795261504033" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/21674795261504033</a>
+(Q1 Publication)
+</p>
 </div>
 
 

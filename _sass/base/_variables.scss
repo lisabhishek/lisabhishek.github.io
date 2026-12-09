@@ -9,18 +9,22 @@
   --accent-base: #1a7a6d;
   --accent: var(--accent-base);
   --accent-hover: color-mix(in srgb, var(--accent-base) 82%, black);
-  --accent-light: color-mix(in srgb, var(--accent-base) 8%, transparent);
-  --on-accent: #ffffff;           // text placed on a solid accent background
+  // Light mode — cool slate professional palette
 
-  // Light mode — warm parchment tones
-  --bg-primary: #f8f6f1;
-  --bg-secondary: #f0ece4;
-  --bg-card: #ffffff;
-  --text-primary: #2c2a25;
-  --text-secondary: #5c5850;
-  --text-muted: #6f6a61;
-  --border-color: #e2ded6;
-  --shadow-sm: 0 1px 3px rgba(44, 42, 37, 0.06);
+--bg-primary: #F4F7FA;
+--bg-secondary: #E7EFF5;
+--bg-card: #FFFFFF;
+
+--text-primary: #243342;
+--text-secondary: #526477;
+--text-muted: #687B8D;
+
+--border-color: #D9E2EA;
+
+--shadow-sm: 0 1px 3px rgba(36, 51, 66, 0.06);
+--shadow-md: 0 4px 12px rgba(36, 51, 66, 0.08);
+--shadow-lg: 0 8px 24px rgba(36, 51, 66, 0.10);
+--shadow-navbar: 0 1px 4px rgba(36, 51, 66, 0.10);
   --shadow-md: 0 4px 12px rgba(44, 42, 37, 0.08);
   --shadow-lg: 0 8px 24px rgba(44, 42, 37, 0.1);
   --shadow-navbar: 0 1px 4px rgba(44, 42, 37, 0.1);

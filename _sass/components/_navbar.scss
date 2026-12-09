@@ -42,41 +42,26 @@
   transition: color var(--transition-fast), background-color var(--transition-fast);
   letter-spacing: 0.02em;
 
- :root:not([data-bs-theme="dark"]) {
-  .navbar {
-    background-color: #11263F !important;
-    border-bottom: 1px solid #263E59;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
+  &:hover {
+    color: var(--accent) !important;
+    background-color: var(--accent-light);
   }
 
-  .navbar-brand {
-    color: #FFFFFF !important;
-  }
+  &.active {
+    color: var(--accent) !important;
+    position: relative;
 
-  .nav-link {
-    color: #DCE7F3 !important;
-
-    &:hover {
-      color: #FFFFFF !important;
-    }
-
-    &.active {
-      color: #32B4FF !important;
-
-      &::after {
-        background-color: #32B4FF;
-      }
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 2px;
+      left: var(--space-3);
+      right: var(--space-3);
+      height: 2px;
+      background-color: var(--accent);
+      border-radius: 1px;
     }
   }
-
-  .dark-mode-toggle,
-  .navbar-toggler,
-  .navbar .icon-link {
-    color: #E5EFFA;
-    border-color: rgba(255, 255, 255, 0.25);
-  }
-}
 }
 
 .dark-mode-toggle {

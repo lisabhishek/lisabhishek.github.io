@@ -59,24 +59,64 @@
 
   {% if page.math or site.math %}{% include mathjax.html %}{% endif %}
 
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "{% if page.url == '/' %}WebSite{% else %}WebPage{% endif %}",
-    "name": "{% if page.title %}{{ page.title | escape }}{% else %}{{ site.name | escape }}{% endif %}",
-    "url": "{{ page.url | absolute_url }}",
-    "description": "{{ site.description | escape }}",
-    "author": {
-      "@type": "Person",
-      "name": "{{ site.name | escape }}",
-      "jobTitle": "{{ site.title | escape }}",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "{{ site.institution | escape }}"
-      }{% if site.links.google_scholar and site.links.google_scholar != "" %},
-      "sameAs": ["{{ site.links.google_scholar }}"{% if site.links.github and site.links.github != "" %}, "{{ site.links.github }}"{% endif %}{% if site.links.orcid and site.links.orcid != "" %}, "{{ site.links.orcid }}"{% endif %}]{% endif %}
-    }
+  
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://lisabhishek.github.io/#profile",
+  "url": "https://lisabhishek.github.io/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://lisabhishek.github.io/#person",
+    "name": "Abhishek Kaushik",
+    "givenName": "Abhishek",
+    "familyName": "Kaushik",
+    "url": "https://lisabhishek.github.io/",
+    "image": "https://lisabhishek.github.io/images/headshot.jpg",
+    "description": "Academic researcher in Library and Information Science, Scholarly Communication, Discourse Analysis and Text Mining.",
+    "jobTitle": "Library Trainee",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Vikram Sarabhai Library, Indian Institute of Management Ahmedabad",
+      "url": "https://library.iima.ac.in/"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Delhi"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Makhanlal Chaturvedi National University"
+      }
+    ],
+    "knowsAbout": [
+      "Library and Information Science",
+      "Digital Scholarship",
+      "Scholarly Communication",
+      "Discourse Analysis",
+      "Sentiment Analysis",
+      "Text Mining",
+      "Web Librarianship",
+      "Information Behaviour"
+    ],
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ORCID",
+      "value": "0009-0009-3792-2942"
+    },
+    "sameAs": [
+      "https://scholar.google.com/citations?user=x5f12M0AAAAJ&hl=en",
+      "https://orcid.org/0009-0009-3792-2942",
+      "https://www.linkedin.com/in/lisabhishek",
+      "https://www.researchgate.net/profile/Abhishek-Kaushik-16",
+      "https://github.com/lisabhishek"
+    ]
   }
-  </script>
+}
+</script>
+{% endif %}
+
 </head>

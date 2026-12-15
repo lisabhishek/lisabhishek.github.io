@@ -122,24 +122,176 @@
 
 // Search bar
 .pub-search {
+  
+/* =========================================
+   PUBLICATIONS PAGE - CARD DESIGN
+   ========================================= */
+
+.publications-page {
   width: 100%;
-  padding: var(--space-3) var(--space-4);
+
+  > h1 {
+    margin-top: 0;
+    margin-bottom: var(--space-6);
+  }
+}
+
+/* Year filter buttons */
+
+.pub-year-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: var(--space-8);
+}
+
+.pub-year-filter {
+  padding: 0.5rem 1.3rem;
   border: 1px solid var(--border-color);
   border-radius: var(--radius-full);
-  background-color: var(--bg-card);
+  background: var(--bg-card);
   color: var(--text-primary);
   font-family: 'DM Sans', sans-serif;
   font-size: 0.875rem;
-  margin-bottom: var(--space-6);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
 
-  &:focus {
-    outline: none;
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px var(--accent-light);
+.pub-year-filter:hover:not([aria-pressed="true"]) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pub-year-filter[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Section headings */
+
+.pub-category {
+  margin-top: var(--space-10);
+}
+
+.pub-category > h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-4);
+}
+
+/* Publication card layout */
+
+.pub-card-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+.pub-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+
+  width: 100%;
+  padding: 1rem 1.25rem;
+
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+
+  transition: border-color var(--transition-fast),
+              box-shadow var(--transition-fast),
+              transform var(--transition-fast);
+}
+
+.pub-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.pub-card__main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Publication titles */
+
+.pub-card__heading {
+  max-width: none;
+  margin: 0 0 0.3rem;
+
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.pub-card__title-link,
+.pub-card__title-link:hover,
+.pub-card__title-link:focus,
+.pub-card__title-text {
+  color: var(--text-primary) !important;
+  text-decoration: none !important;
+  background-image: none !important;
+  padding-bottom: 0 !important;
+}
+
+.pub-card__title-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Citation text */
+
+.pub-card__citation {
+  max-width: none;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.925rem;
+  line-height: 1.65;
+}
+
+.pub-card__citation em {
+  color: var(--text-secondary);
+}
+
+/* Reuse the existing teal year badge */
+
+.pub-card .year-badge {
+  float: none;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  margin: 0.15rem 0 0 0.5rem;
+}
+
+/* Filtering */
+
+.pub-card[hidden],
+.pub-category[hidden] {
+  display: none !important;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .pub-card {
+    padding: 0.9rem;
+    gap: 0.5rem;
   }
 
-  &::placeholder {
-    color: var(--text-muted);
+  .pub-card__heading {
+    font-size: 1.05rem;
+  }
+
+  .pub-card__citation {
+    font-size: 0.85rem;
+  }
+
+  .pub-year-filter {
+    padding: 0.45rem 1rem;
   }
 }

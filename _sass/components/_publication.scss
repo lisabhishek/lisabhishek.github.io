@@ -1,3 +1,4 @@
+
 // =============================================================
 // Publication entry
 // =============================================================
@@ -112,6 +113,8 @@
     color: var(--accent);
     border-color: var(--accent);
   }
+}
+
 // Search bar
 .pub-search {
   width: 100%;
@@ -135,7 +138,6 @@
   &::placeholder {
     color: var(--text-muted);
   }
-}
 }
 
 /* Year filter buttons */

@@ -65,7 +65,17 @@ publications:
 <span class="pub-card__title-text">{{ pub.title | escape }}</span>
 {% endif %}
 </h3>
-<p class="pub-card__citation">{{ pub.authors | escape }} ({{ pub.year }}). <em>{{ pub.venue | escape }}</em>{% if pub.details %}, {{ pub.details | escape }}{% endif %}.</p>
+
+<p class="pub-card__citation">
+  {{ pub.authors | escape }} ({{ pub.year }}).
+  <em>{{ pub.venue | escape }}</em>{% if pub.details %}, {{ pub.details | escape }}{% endif %}.
+  {% if pub.link contains 'doi.org' %}
+    <a href="{{ pub.link | escape }}" target="_blank" rel="noopener noreferrer">{{ pub.link | escape }}</a>
+  {% elsif pub.link %}
+    <a href="{{ pub.link | escape }}" target="_blank" rel="noopener noreferrer">Read Paper</a>
+  {% endif %}
+</p>
+
 </div>
 <span class="year-badge pub-card__year">{{ pub.year }}</span>
 </article>

@@ -89,6 +89,73 @@
     });
   }
 
+  // ----- Publications Year Filter -----
+
+  var publicationsRoot = document.querySelector('[data-publications]');
+
+  if (publicationsRoot) {
+
+    var filterButtons = publicationsRoot.querySelectorAll(
+      '[data-publication-filter]'
+    );
+
+    var publicationCards = publicationsRoot.querySelectorAll(
+      '[data-publication-card]'
+    );
+
+    var publicationSections = publicationsRoot.querySelectorAll(
+      '[data-publication-section]'
+    );
+
+    filterButtons.forEach(function (button) {
+
+      button.addEventListener('click', function () {
+
+        var selectedYear = this.getAttribute(
+          'data-publication-filter'
+        );
+
+        // Update active filter button
+        filterButtons.forEach(function (btn) {
+
+          var active =
+            btn.getAttribute('data-publication-filter') === selectedYear;
+
+          btn.setAttribute(
+            'aria-pressed',
+            active ? 'true' : 'false'
+          );
+
+        });
+
+        // Filter individual publication cards
+        publicationCards.forEach(function (card) {
+
+          var cardYear = card.getAttribute('data-year');
+
+          card.hidden =
+            selectedYear !== 'all' &&
+            cardYear !== selectedYear;
+
+        });
+
+        // Hide categories with no visible publications
+        publicationSections.forEach(function (section) {
+
+          var visibleCard = section.querySelector(
+            '[data-publication-card]:not([hidden])'
+          );
+
+          section.hidden = !visibleCard;
+
+        });
+
+      });
+
+    });
+
+  }
+
   // ----- Copy BibTeX Button -----
 
   document.querySelectorAll('.pub-collapse').forEach(function (collapse) {

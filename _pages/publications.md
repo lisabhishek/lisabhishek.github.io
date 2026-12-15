@@ -75,7 +75,6 @@ publications:
     <a href="{{ pub.link | escape }}" target="_blank" rel="noopener noreferrer">Read Paper</a>
   {% endif %}
 </p>
-
 </div>
 <span class="year-badge pub-card__year">{{ pub.year }}</span>
 </article>
